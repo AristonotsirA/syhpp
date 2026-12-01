@@ -117,6 +117,40 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     left: -9.33%;
     object-fit: fill;
 }
+/* 신풍제약의 전후 화면을 같은 크기에서 비교한다. */
+.project-comparison {
+    grid-area: media;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    align-self: start;
+}
+.comparison-item { display: block; min-width: 0; }
+.comparison-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    padding: 0 0 10px;
+    font-size: 15px;
+    font-weight: 700;
+}
+.comparison-label span { color: var(--muted); }
+.comparison-item img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border: 1px solid var(--line);
+    object-fit: contain;
+}
+.comparison-item:hover img { border-color: var(--ink); }
+.comparison-item:hover { text-decoration: none; }
+.comparison-item:hover .comparison-label { text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 720px) {
+    .project-comparison { grid-template-columns: minmax(0, 1fr); }
+}
+
 .project-copy { grid-area: copy; padding-top: 6px; min-width: 0; }
 .project-meta { display: flex; gap: 18px; align-items: center; color: var(--muted); font-size: 15px; }
 .project-meta .display { min-width: 72px; color: var(--ink); font-size: 44px; line-height: 48px; }

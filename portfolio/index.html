@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="웹 퍼블리셔 신요한의 포트폴리오. 우메종 상세페이지 리디자인과 신풍제약 웹사이트 리뉴얼.">
     <title>신요한 · 웹 퍼블리싱 포트폴리오</title>
-    <link rel="stylesheet" href="site.css?v=20261201-color">
+    <link rel="stylesheet" href="site.css?v=20261201-compare">
 </head>
 <body id="top">
     <a class="skip" href="#main">본문 바로가기</a>
@@ -49,14 +49,21 @@
                     <h3>우메종 1++ 한우선물세트 리디자인</h3>
                     <p class="project-summary">인지도 낮은 한우 선물세트 상세페이지를 근거 중심 12섹션으로 재구성</p>
                     <div class="project-links">
-                        <a href="assets/woomaison.png" data-image-preview>상세 이미지 보기 <span aria-hidden="true">→</span></a>
+                        <a href="assets/woomaison.png" data-image-preview="우메종 1++ 한우선물세트 리디자인">상세 이미지 보기 <span aria-hidden="true">→</span></a>
                         <p class="formats">Figma <span>PDF</span> <span>PPT</span></p>
                     </div>
                 </div>
             </article>
             <article class="project project-reverse">
-                <div class="project-media project-crop">
-                    <img src="assets/shinpoong.png" alt="신풍제약 리뉴얼 웹사이트 메인 화면" loading="lazy">
+                <div class="project-comparison" role="group" aria-label="신풍제약 리뉴얼 전후 비교">
+                    <a class="comparison-item" href="assets/shinpoong-before.png" data-image-preview="신풍제약 · 리뉴얼 전" aria-label="리뉴얼 전 화면 확대">
+                        <span class="comparison-label">리뉴얼 전<span aria-hidden="true">↗</span></span>
+                        <img src="assets/shinpoong-before.png" alt="" width="1600" height="900" loading="lazy" decoding="async">
+                    </a>
+                    <a class="comparison-item" href="assets/shinpoong.png?v=20261201-compare" data-image-preview="신풍제약 · 리뉴얼 후" aria-label="리뉴얼 후 화면 확대">
+                        <span class="comparison-label">리뉴얼 후<span aria-hidden="true">↗</span></span>
+                        <img src="assets/shinpoong.png?v=20261201-compare" alt="" width="1600" height="900" loading="lazy" decoding="async">
+                    </a>
                 </div>
                 <div class="project-copy">
                     <p class="project-meta"><span class="display">02</span> 웹사이트</p>
@@ -135,11 +142,20 @@
     </dialog>
     <script>
         const preview = document.querySelector('#work-preview');
-        const opener = document.querySelector('[data-image-preview]');
-        opener.addEventListener('click', (event) => {
-            if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-            event.preventDefault();
-            preview.showModal();
+        const previewTitle = preview.querySelector('#image-title');
+        const previewImage = preview.querySelector('img');
+        const imageLink = preview.querySelector('.original-image');
+        document.querySelectorAll('[data-image-preview]').forEach((opener) => {
+            opener.addEventListener('click', (event) => {
+                if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                const title = opener.dataset.imagePreview;
+                previewTitle.textContent = title;
+                previewImage.alt = title + ' 화면';
+                previewImage.src = opener.href;
+                imageLink.href = opener.href;
+                preview.showModal();
+            });
         });
         preview.addEventListener('click', (event) => {
             if (event.target === preview) {
