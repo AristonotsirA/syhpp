@@ -13,6 +13,14 @@
     font-display: swap;
 }
 
+@font-face {
+    font-family: "Noto Serif KR";
+    src: url("assets/noto-serif-kr-headings.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+}
+
 :root {
     --ink: #171715;
     --paper: #fff;
@@ -52,6 +60,12 @@ img { display: block; max-width: 100%; }
 .wrap { width: min(calc(100% - var(--gutter) * 2), 1280px); margin-inline: auto; }
 .dark { color: var(--inverse); background: var(--ink); }
 .display { font-family: var(--display); font-weight: 400; line-height: 1.04; }
+.display-ko {
+    font-family: "Noto Serif KR", Batang, serif;
+    font-size: clamp(48px, 5.85vw, 84px);
+    letter-spacing: -.04em;
+    line-height: 1.16;
+}
 section[id], footer[id] { scroll-margin-top: 24px; }
 
 .masthead-inner {
@@ -90,7 +104,7 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .portrait { width: min(100%, 232px); height: auto; margin-top: 26px; }
 
 .works { padding-block: 72px 100px; }
-.works > h2 { font-size: clamp(68px, 7.5vw, 108px); letter-spacing: -0.014em; margin: 0 0 34px -5px; }
+.works > h2 { margin-bottom: 34px; }
 .project {
     display: grid;
     grid-template-columns: minmax(0, 872fr) minmax(0, 334fr);
@@ -111,24 +125,25 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     align-self: start;
     gap: 14px;
     min-width: 0;
-    padding: clamp(18px, 3.7vw, 52px) clamp(14px, 2.7vw, 36px);
-    border: 1px solid var(--line);
-    background: #f5f5f3;
+    padding-block: clamp(12px, 2.2vw, 32px);
 }
 .mockup-hint { color: var(--muted); font-size: 13px; text-align: center; }
 .phone-mockup {
-    width: min(100%, 338px);
-    padding: 7px;
+    display: grid;
+    grid-template-rows: 16px minmax(0, 1fr);
+    width: min(100%, 300px, max(220px, 39svh));
+    aspect-ratio: 6 / 13;
+    padding: 5px;
     overflow: hidden;
     border: 1px solid #464643;
-    border-radius: 28px;
+    border-radius: 36px;
     background: var(--ink);
     box-shadow: 0 12px 24px rgb(23 23 21 / 14%);
 }
 .phone-camera {
-    width: 8px;
-    height: 8px;
-    margin: 4px auto 7px;
+    place-self: center;
+    width: 7px;
+    height: 7px;
     border: 1px solid #555653;
     border-radius: 50%;
     background: #292a28;
@@ -136,9 +151,10 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .phone-screen {
     display: block;
     width: 100%;
-    height: clamp(360px, 60dvh, 550px);
+    height: 100%;
+    min-height: 0;
     border: 0;
-    border-radius: 0 0 21px 21px;
+    border-radius: 23px 23px 29px 29px;
     background: #28251b;
 }
 .laptop-mockup { width: min(100%, 790px); }
@@ -188,7 +204,6 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     background: #62635f;
 }
 @media (max-width: 720px) {
-    .phone-mockup { max-width: 319px; }
     .laptop-lid { border-radius: 7px 7px 0 0; }
     .laptop-lid::before { width: 3px; height: 3px; }
 }
@@ -211,7 +226,6 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .project-source:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; }
 .split { display: grid; border-top: 1px solid var(--line); gap: clamp(32px, 4vw, 64px); }
 .profile { grid-template-columns: minmax(0, 428fr) minmax(0, 798fr); padding-block: 70px 56px; border-top: 0; }
-.profile h2 { font-size: clamp(58px, 5.9vw, 85px); letter-spacing: -0.014em; margin-left: -3px; }
 .profile-content { padding-top: 8px; }
 .bio { border-block: 1px solid var(--line); padding-top: 16px; }
 .bio-row { display: grid; grid-template-columns: minmax(112px, 170fr) minmax(0, 546fr); gap: 20px; padding-block: 5px 8px; }
@@ -221,7 +235,6 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .bio-cert { border-top: 1px solid var(--line); padding-block: 18px 22px; }
 .bio-cert time { display: inline-block; margin-right: clamp(12px, 4.3vw, 62px); }
 .skills { grid-template-columns: minmax(0, 428fr) minmax(0, 798fr); padding-block: 52px 64px; }
-.skills h2, .process h2 { font-size: clamp(64px, 6.67vw, 96px); letter-spacing: -0.015em; margin-left: -4px; }
 .skill-list { margin-top: 15px; border-top: 1px solid var(--line); }
 .skill-list > div {
     display: grid;
@@ -323,7 +336,6 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     .project-summary { margin-top: 10px; }
     .project-links { margin-top: 18px; }
     .split { gap: 20px; }
-    .profile h2 { font-size: clamp(53px, 11vw, 78px); }
     .profile-content, .skill-list { padding-top: 0; margin-top: 0; }
     .bio-row { grid-template-columns: minmax(90px, 1fr) minmax(0, 2.4fr); gap: 10px; }
     .bio-pr { min-height: 0; }
