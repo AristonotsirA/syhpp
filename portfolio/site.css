@@ -113,6 +113,7 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     border-top: 1px solid var(--line);
     padding-top: 41px;
 }
+#woomaison { padding-inline-end: clamp(0px, calc((100vw - 720px) / 13), 56px); }
 .project + .project { margin-top: 57px; padding-top: 43px; }
 .project-reverse { grid-template-columns: minmax(0, 334fr) minmax(0, 872fr); grid-template-areas: "copy media"; }
 .project-media { grid-area: media; position: relative; overflow: hidden; align-self: start; aspect-ratio: 872 / 490; }
