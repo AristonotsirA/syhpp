@@ -262,6 +262,10 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .mobile-label { display: none; }
 
 .portfolio-footer { padding-bottom: 36px; }
+.practice-links { margin-bottom: 22px; padding-top: 18px; border-top: 1px solid var(--line); }
+.practice-links summary { cursor: pointer; color: var(--muted); font-size: 14px; font-weight: 600; }
+.practice-links summary:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+.practice-links ul { display: flex; flex-wrap: wrap; gap: 8px 22px; list-style: none; padding: 12px 0 0; font-size: 14px; }
 .copyright { border-top: 1px solid var(--line); padding-top: 24px; color: var(--muted); font-size: 15px; }
 
 /* Hello Github 홈에서도 포트폴리오와 같은 글꼴·색·여백을 사용한다. */
