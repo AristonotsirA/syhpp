@@ -92,7 +92,7 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     font-size: 15px;
 }
 .keywords li + li::before { content: "/"; padding-inline: 12px; }
-.portrait { width: 100%; aspect-ratio: 476 / 588; object-fit: cover; filter: grayscale(1); }
+.portrait { width: 100%; aspect-ratio: 476 / 588; object-fit: cover; }
 
 .works { padding-block: 72px 100px; }
 .works > h2 { font-size: clamp(68px, 7.5vw, 108px); letter-spacing: -0.014em; margin: 0 0 34px -5px; }
