@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="웹 퍼블리셔 신요한의 포트폴리오. 우메종 상세페이지 리디자인과 신풍제약 웹사이트 리뉴얼.">
     <title>신요한 · 웹 퍼블리싱 포트폴리오</title>
-    <link rel="stylesheet" href="portfolio/site.css?v=20261201-ko-mockups">
+    <link rel="stylesheet" href="portfolio/site.css?v=20261201-projects">
 </head>
 <body id="top">
     <a class="skip" href="#main">본문 바로가기</a>
@@ -16,7 +16,7 @@
                 <a href="#about">자기소개</a>
                 <a href="#skills">역량</a>
                 <a href="#ai">AI 활용</a>
-                <a href="#works">작업물</a>
+                <a href="#works">프로젝트</a>
             </nav>
         </div>
     </header>
@@ -88,7 +88,7 @@
         </section>
 
         <section class="wrap works" id="works" aria-labelledby="works-title">
-            <h2 id="works-title" class="display display-ko">작업물</h2>
+            <h2 id="works-title" class="display display-ko">프로젝트</h2>
             <article class="project" id="woomaison">
                 <div class="mockup-stage">
                     <div class="phone-mockup">
@@ -98,12 +98,14 @@
                     <p class="mockup-hint">휴대폰 화면 안에서 스크롤해 보세요.</p>
                 </div>
                 <div class="project-copy">
-                    <p class="project-meta"><span class="display">01</span> 상세페이지</p>
-                    <h3>우메종 1++ 한우선물세트 리디자인</h3>
+                    <header class="project-heading">
+                        <span class="display" aria-hidden="true">01</span>
+                        <h3>우메종 1++ 한우선물세트 리디자인</h3>
+                    </header>
                     <p class="project-summary">한우 선물세트의 선별 기준과 부위 구성, 포장·배송 정보를 구매 흐름에 맞춰 구성했습니다.</p>
                     <div class="project-links">
                         <a class="project-cta" href="portfolio/woomaison.html?v=motion-1">전체 상세페이지 보기 <span aria-hidden="true">↗</span></a>
-                        <a class="project-source" href="https://www.figma.com/design/0Q1FgvPkWWKSNdsgaSJR6X/?node-id=53-4">Figma 원본 <span aria-hidden="true">↗</span></a>
+                        <a class="project-cta project-cta-outline" href="https://www.figma.com/design/0Q1FgvPkWWKSNdsgaSJR6X/?node-id=53-4">Figma 원본 <span aria-hidden="true">↗</span></a>
                     </div>
                 </div>
             </article>
@@ -120,12 +122,14 @@
                     </div>
                 </div>
                 <div class="project-copy">
-                    <p class="project-meta"><span class="display">02</span> 웹사이트</p>
-                    <h3>신풍제약 리뉴얼</h3>
+                    <header class="project-heading">
+                        <span class="display" aria-hidden="true">02</span>
+                        <h3>신풍제약 리뉴얼</h3>
+                    </header>
                     <p class="project-summary">제약회사인 신풍제약의 웹사이트를 보다 직관적이고 소비자에게 친근하게 다가오도록 재구성했습니다.</p>
                     <div class="project-links">
                         <a class="project-cta" href="Shinpoong/index.html">리뉴얼 사이트 보기 <span aria-hidden="true">↗</span></a>
-                        <button class="project-source" type="button" aria-controls="shinpoong-preview" aria-expanded="false" data-laptop-preview hidden>노트북에서 둘러보기 <span aria-hidden="true">↗</span></button>
+                        <button class="project-cta project-cta-outline" type="button" aria-controls="shinpoong-preview" aria-expanded="false" data-laptop-preview hidden><span class="preview-label">노트북에서 둘러보기</span> <span class="preview-icon" aria-hidden="true">↗</span></button>
                     </div>
                 </div>
             </article>
@@ -162,7 +166,8 @@
             previewButton.setAttribute("aria-expanded", String(opening));
             laptopImage.hidden = opening;
             laptopFrame.hidden = !opening;
-            previewButton.textContent = opening ? "미리보기로 돌아가기" : "노트북에서 둘러보기 ↗";
+            previewButton.querySelector(".preview-label").textContent = opening ? "미리보기로 돌아가기" : "노트북에서 둘러보기";
+            previewButton.querySelector(".preview-icon").textContent = opening ? "↶" : "↗";
             if (opening) {
                 fitLaptopScreen();
                 laptopFrame.src = "Shinpoong/index.html";
