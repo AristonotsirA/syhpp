@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="웹 퍼블리셔 신요한의 포트폴리오. 우메종 상세페이지 리디자인과 신풍제약 웹사이트 리뉴얼.">
     <title>신요한 · 웹 퍼블리싱 포트폴리오</title>
-    <link rel="stylesheet" href="site.css?v=20261201-compare">
+    <link rel="stylesheet" href="site.css?v=20261201-mockups">
 </head>
 <body id="top">
     <a class="skip" href="#main">본문 바로가기</a>
@@ -13,11 +13,10 @@
         <div class="wrap masthead-inner">
             <a class="wordmark" href="../" aria-label="SHIN YOHAN · Hello Github 홈">SHIN YOHAN</a>
             <nav aria-label="포트폴리오 메뉴">
-                <a href="#works">Works</a>
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#ai">AI</a>
-                <a href="#contact">Contact</a>
+                <a href="#works">Works</a>
             </nav>
         </div>
     </header>
@@ -34,53 +33,12 @@
                         <li>#AI활용</li>
                     </ul>
                 </div>
-                <img class="portrait" src="assets/portrait.png" alt="신요한의 프로필 사진" fetchpriority="high">
             </div>
-        </section>
-
-        <section class="wrap works" id="works" aria-labelledby="works-title">
-            <h2 id="works-title" class="display">Works</h2>
-            <article class="project">
-                <div class="project-media">
-                    <img src="assets/woomaison.png" alt="우메종 프리미엄 한우 선물세트 상세페이지 표지" loading="lazy">
-                </div>
-                <div class="project-copy">
-                    <p class="project-meta"><span class="display">01</span> 상세페이지</p>
-                    <h3>우메종 1++ 한우선물세트 리디자인</h3>
-                    <p class="project-summary">인지도 낮은 한우 선물세트 상세페이지를 근거 중심 12섹션으로 재구성</p>
-                    <div class="project-links">
-                        <a href="assets/woomaison.png" data-image-preview="우메종 1++ 한우선물세트 리디자인">상세 이미지 보기 <span aria-hidden="true">→</span></a>
-                        <p class="formats">Figma <span>PDF</span> <span>PPT</span></p>
-                    </div>
-                </div>
-            </article>
-            <article class="project project-reverse">
-                <div class="project-comparison" role="group" aria-label="신풍제약 리뉴얼 전후 비교">
-                    <a class="comparison-item" href="assets/shinpoong-before.png" data-image-preview="신풍제약 · 리뉴얼 전" aria-label="리뉴얼 전 화면 확대">
-                        <span class="comparison-label">리뉴얼 전<span aria-hidden="true">↗</span></span>
-                        <img src="assets/shinpoong-before.png" alt="" width="1600" height="900" loading="lazy" decoding="async">
-                    </a>
-                    <a class="comparison-item" href="assets/shinpoong.png?v=20261201-compare" data-image-preview="신풍제약 · 리뉴얼 후" aria-label="리뉴얼 후 화면 확대">
-                        <span class="comparison-label">리뉴얼 후<span aria-hidden="true">↗</span></span>
-                        <img src="assets/shinpoong.png?v=20261201-compare" alt="" width="1600" height="900" loading="lazy" decoding="async">
-                    </a>
-                </div>
-                <div class="project-copy">
-                    <p class="project-meta"><span class="display">02</span> 웹사이트</p>
-                    <h3>신풍제약 리뉴얼</h3>
-                    <p class="project-summary">제약회사인 신풍제약의 웹사이트를 보다 직관적이고 소비자에게 친근하게 다가오도록 재구성</p>
-                    <div class="project-links">
-                        <a href="../Shinpoong/index.html">사이트 보기 <span aria-hidden="true">→</span></a>
-                        <p class="formats">Figma <span>PDF</span> <span>PPT</span></p>
-                    </div>
-                </div>
-            </article>
         </section>
 
         <section class="wrap profile split" id="about" aria-labelledby="about-title">
             <h2 id="about-title" class="display">Introduce myself</h2>
             <div class="profile-content">
-                <p class="profile-label">ABOUT ME</p>
                 <dl class="bio">
                     <div class="bio-row"><dt>SCHOOL</dt><dd>수원공업고등학교 · 전기융합제어과</dd></div>
                     <div class="bio-row"><dt>ACADEMY</dt><dd>하이미디어아카데미 · 웹퍼블리싱 과정</dd></div>
@@ -93,17 +51,26 @@
         <section class="wrap skills split" id="skills" aria-labelledby="skills-title">
             <div>
                 <h2 id="skills-title" class="display">Skills</h2>
-                <p class="skills-intro">프로그램별로 할 수 있는 작업</p>
+                <img class="portrait" src="assets/portrait.png" alt="신요한의 프로필 사진" loading="lazy">
             </div>
-            <dl class="skill-list">
-                <div><dt>Figma</dt><dd>오토레이아웃, 컴포넌트, 프로토타입</dd></div>
-                <div><dt>Photoshop</dt><dd>누끼, 보정, 이미지 합성</dd></div>
-                <div><dt>HTML / CSS / JS</dt><dd>반응형 웹사이트 퍼블리싱, Swiper 플러그인</dd></div>
-                <div><dt>VS Code / GitHub</dt><dd>코드 작성, 깃허브 페이지 배포</dd></div>
-            </dl>
+            <div class="skills-detail">
+                <dl class="skill-list">
+                    <div><dt>Figma</dt><dd>우메종 한우 선물세트 상세페이지 구성과 오토레이아웃</dd></div>
+                    <div><dt>Photoshop</dt><dd>우메종 상세페이지의 한우 제품 사진 누끼와 색 보정</dd></div>
+                    <div><dt>HTML / CSS / JS</dt><dd>신풍제약 메인 반응형 퍼블리싱과 Swiper 슬라이드 구현</dd></div>
+                    <div><dt>VS Code / GitHub</dt><dd>신풍제약 리뉴얼과 포트폴리오의 코드 관리 및 GitHub Pages 배포</dd></div>
+                </dl>
+                <div class="skills-contact" id="contact">
+                    <h3>연락처</h3>
+                    <dl>
+                        <div><dt>메일</dt><dd><a href="mailto:AristonotsirA@kyklosm.com">AristonotsirA@kyklosm.com <span aria-hidden="true">↗</span></a></dd></div>
+                        <div><dt>GitHub</dt><dd><a href="https://github.com/AristonotsirA">github.com/AristonotsirA <span aria-hidden="true">↗</span></a></dd></div>
+                    </dl>
+                </div>
+            </div>
         </section>
 
-        <section class="process dark" id="ai" aria-labelledby="ai-title">
+        <section class="process" id="ai" aria-labelledby="ai-title">
             <div class="wrap">
                 <h2 id="ai-title" class="display">with AI</h2>
                 <table class="process-table">
@@ -119,49 +86,80 @@
                 </table>
             </div>
         </section>
+
+        <section class="wrap works" id="works" aria-labelledby="works-title">
+            <h2 id="works-title" class="display">Works</h2>
+            <article class="project" id="woomaison">
+                <div class="mockup-stage">
+                    <div class="phone-mockup">
+                        <div class="phone-camera" aria-hidden="true"></div>
+                        <iframe class="phone-screen" src="woomaison.html" title="우메종 한우 선물세트 모바일 상세페이지" loading="lazy"></iframe>
+                    </div>
+                    <p class="mockup-hint">휴대폰 화면 안에서 스크롤해 보세요.</p>
+                </div>
+                <div class="project-copy">
+                    <p class="project-meta"><span class="display">01</span> 상세페이지</p>
+                    <h3>우메종 1++ 한우선물세트 리디자인</h3>
+                    <p class="project-summary">한우 선물세트의 선별 기준과 부위 구성, 포장·배송 정보를 구매 흐름에 맞춰 구성했습니다.</p>
+                    <div class="project-links">
+                        <a class="project-cta" href="woomaison.html">전체 상세페이지 보기 <span aria-hidden="true">↗</span></a>
+                        <a class="project-source" href="https://www.figma.com/design/0Q1FgvPkWWKSNdsgaSJR6X/?node-id=393-30">Figma 원본 <span aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </article>
+            <article class="project project-reverse" id="shinpoong">
+                <div class="mockup-stage">
+                    <div class="laptop-mockup">
+                        <div class="laptop-lid">
+                            <div class="laptop-screen" id="shinpoong-preview">
+                                <img src="assets/shinpoong.png?v=20261201-compare" alt="신풍제약 리뉴얼 웹사이트 메인 화면" width="1600" height="900" loading="lazy">
+                                <iframe title="신풍제약 리뉴얼 웹사이트 둘러보기" width="1600" height="900" hidden></iframe>
+                            </div>
+                        </div>
+                        <div class="laptop-base" aria-hidden="true"></div>
+                    </div>
+                </div>
+                <div class="project-copy">
+                    <p class="project-meta"><span class="display">02</span> 웹사이트</p>
+                    <h3>신풍제약 리뉴얼</h3>
+                    <p class="project-summary">제약회사인 신풍제약의 웹사이트를 보다 직관적이고 소비자에게 친근하게 다가오도록 재구성했습니다.</p>
+                    <div class="project-links">
+                        <a class="project-cta" href="../Shinpoong/index.html">리뉴얼 사이트 보기 <span aria-hidden="true">↗</span></a>
+                        <button class="project-source" type="button" aria-controls="shinpoong-preview" aria-expanded="false" data-laptop-preview hidden>노트북에서 둘러보기 <span aria-hidden="true">↗</span></button>
+                    </div>
+                </div>
+            </article>
+        </section>
     </main>
 
-    <footer class="wrap contact" id="contact">
-        <div class="contact-grid">
-            <h2 class="display">Contact</h2>
-            <dl>
-                <div><dt>MAIL</dt><dd><a href="mailto:AristonotsirA@kyklosm.com">AristonotsirA@kyklosm.com <span aria-hidden="true">↗</span></a></dd></div>
-                <div><dt>GITHUB</dt><dd><a href="https://github.com/AristonotsirA">github.com/AristonotsirA <span aria-hidden="true">↗</span></a></dd></div>
-            </dl>
-        </div>
+    <footer class="wrap portfolio-footer">
         <p class="copyright">© 신요한 Portfolio</p>
     </footer>
 
-    <dialog class="image-dialog" id="work-preview" aria-labelledby="image-title">
-        <div class="image-dialog-heading">
-            <h2 id="image-title">우메종 1++ 한우선물세트 리디자인</h2>
-            <form method="dialog"><button type="submit" autofocus>닫기</button></form>
-        </div>
-        <img src="assets/woomaison.png" alt="우메종 프리미엄 한우 선물세트 상세페이지 프로젝트 이미지" loading="lazy">
-        <a class="original-image" href="assets/woomaison.png">원본 이미지 열기 <span aria-hidden="true">↗</span></a>
-    </dialog>
     <script>
-        const preview = document.querySelector('#work-preview');
-        const previewTitle = preview.querySelector('#image-title');
-        const previewImage = preview.querySelector('img');
-        const imageLink = preview.querySelector('.original-image');
-        document.querySelectorAll('[data-image-preview]').forEach((opener) => {
-            opener.addEventListener('click', (event) => {
-                if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-                event.preventDefault();
-                const title = opener.dataset.imagePreview;
-                previewTitle.textContent = title;
-                previewImage.alt = title + ' 화면';
-                previewImage.src = opener.href;
-                imageLink.href = opener.href;
-                preview.showModal();
-            });
-        });
-        preview.addEventListener('click', (event) => {
-            if (event.target === preview) {
-                const bounds = preview.getBoundingClientRect();
-                if (event.clientX < bounds.left || event.clientX > bounds.right ||
-                    event.clientY < bounds.top || event.clientY > bounds.bottom) preview.close();
+        const previewButton = document.querySelector('[data-laptop-preview]');
+        const laptopScreen = document.getElementById('shinpoong-preview');
+        const laptopImage = laptopScreen.querySelector('img');
+        const laptopFrame = laptopScreen.querySelector('iframe');
+
+        function fitLaptopScreen() {
+            laptopFrame.style.setProperty('--screen-scale', laptopScreen.clientWidth / laptopFrame.width);
+        }
+
+        new ResizeObserver(fitLaptopScreen).observe(laptopScreen);
+        previewButton.hidden = false;
+        previewButton.addEventListener('click', () => {
+            const opening = laptopFrame.hidden;
+            previewButton.setAttribute("aria-expanded", String(opening));
+            laptopImage.hidden = opening;
+            laptopFrame.hidden = !opening;
+            previewButton.textContent = opening ? "미리보기로 돌아가기" : "노트북에서 둘러보기 ↗";
+            if (opening) {
+                fitLaptopScreen();
+                laptopFrame.src = "../Shinpoong/index.html";
+                laptopFrame.focus();
+            } else {
+                laptopFrame.removeAttribute("src");
             }
         });
     </script>
