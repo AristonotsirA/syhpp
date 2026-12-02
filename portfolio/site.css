@@ -79,6 +79,29 @@ section[id], footer[id] { scroll-margin-top: 24px; }
 .wordmark { font-size: 18px; font-weight: 700; letter-spacing: 1.3px; }
 .masthead nav { display: flex; gap: clamp(18px, 3.5vw, 58px); align-items: center; font-size: 15px; }
 .masthead nav a { padding-block: 8px; }
+.cover { position: relative; isolation: isolate; overflow: hidden; }
+.cover-video, .cover::before { position: absolute; inset: 0; pointer-events: none; }
+.cover-video { z-index: -2; width: 100%; height: 100%; object-fit: cover; }
+.cover::before {
+    z-index: -1;
+    content: "";
+    background:
+        linear-gradient(180deg, var(--ink), transparent 24%),
+        linear-gradient(90deg, rgb(0 0 0 / 72%) 0%, rgb(0 0 0 / 64%) 55%, rgb(0 0 0 / 27%) 100%);
+}
+.cover-video-toggle {
+    position: absolute;
+    right: var(--gutter);
+    bottom: 16px;
+    min-height: 36px;
+    padding: 6px 13px;
+    border: 1px solid rgb(255 255 255 / 55%);
+    border-radius: 999px;
+    color: var(--inverse);
+    background: rgb(0 0 0 / 72%);
+    font-size: 13px;
+}
+.cover-video-toggle:hover { background: var(--ink); }
 .cover-grid { padding-block: clamp(80px, 11vw, 158px) clamp(70px, 9vw, 130px); }
 .cover-copy { max-width: 960px; }
 .cover h1 { font-size: clamp(82px, 15.6vw, 220px); letter-spacing: -0.023em; margin-left: -0.035em; }
@@ -97,7 +120,7 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     flex-wrap: wrap;
     gap: 2px 0;
     list-style: none;
-    color: var(--muted-inverse);
+    color: var(--inverse);
     font-size: 15px;
 }
 .keywords li + li::before { content: "/"; padding-inline: 12px; }
@@ -347,7 +370,8 @@ section[id], footer[id] { scroll-margin-top: 24px; }
     .masthead-inner { min-height: 0; align-items: flex-start; flex-direction: column; gap: 9px; padding-block: 18px 10px; }
     .masthead nav { width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 3px 15px; font-size: 14px; }
     .project, .split, .hub-feature { grid-template-columns: minmax(0, 1fr); }
-    .cover-grid { padding-block: 64px 57px; }
+    .cover::before { background: linear-gradient(180deg, var(--ink), rgb(0 0 0 / 68%) 30%); }
+    .cover-grid { padding-block: 64px 67px; }
     .cover h1 { font-size: clamp(74px, 16.5vw, 120px); }
     .intro { padding-top: 18px; margin-top: 18px; }
     .keywords { padding-top: 22px; font-size: 13px; }
