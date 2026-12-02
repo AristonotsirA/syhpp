@@ -89,19 +89,6 @@ section[id], footer[id] { scroll-margin-top: 24px; }
         linear-gradient(180deg, var(--ink), transparent 24%),
         linear-gradient(90deg, rgb(0 0 0 / 72%) 0%, rgb(0 0 0 / 64%) 55%, rgb(0 0 0 / 27%) 100%);
 }
-.cover-video-toggle {
-    position: absolute;
-    right: var(--gutter);
-    bottom: 16px;
-    min-height: 36px;
-    padding: 6px 13px;
-    border: 1px solid rgb(255 255 255 / 55%);
-    border-radius: 999px;
-    color: var(--inverse);
-    background: rgb(0 0 0 / 72%);
-    font-size: 13px;
-}
-.cover-video-toggle:hover { background: var(--ink); }
 .cover-grid { padding-block: clamp(80px, 11vw, 158px) clamp(70px, 9vw, 130px); }
 .cover-copy { max-width: 960px; }
 .cover h1 { font-size: clamp(82px, 15.6vw, 220px); letter-spacing: -0.023em; margin-left: -0.035em; }
